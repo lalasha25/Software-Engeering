@@ -1,0 +1,22 @@
+{
+  "name": "boonese-shop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "problem1": "ts-node src/problem1-adapter-facade/demo.ts",
+    "problem2": "ts-node -e \"require('./src/problem2-facade/demo.ts').runProblem2()\"",
+    "problem3": "ts-node -e \"require('./src/problem3-proxy/demo.ts').runProblem3()\"",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
